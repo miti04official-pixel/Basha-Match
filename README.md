@@ -100,3 +100,25 @@ npm run dev
 # 3. To seed MongoDB directly:
 npm run seed
 ```
+
+---
+
+## Deploying to Vercel
+
+This repo is wired for Vercel: the Vite frontend is built to `dist/`, and the
+Express API runs as a serverless function at `api/index.js` (routed by
+`vercel.json`).
+
+1. Import the repo at [vercel.com/new](https://vercel.com/new).
+2. Add these **Environment Variables** in the Vercel project settings:
+   - `MONGODB_URI` — your MongoDB Atlas connection string (required; the
+     serverless filesystem is read-only, so the JSON fallback cannot persist).
+   - `JWT_SECRET` — any strong secret.
+   - Optional: `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`,
+     `CLOUDINARY_API_SECRET` for image uploads.
+3. Deploy. Vercel builds `dist/` and exposes the API under `/api/*`.
+
+If `/api/*` returns an HTML page such as "The page could not be found", the
+frontend will now show a clear "Cannot reach the BasaMatch API" message instead
+of a JSON parse error. Check that `MONGODB_URI` is set and the deployment has
+finished.

@@ -2,6 +2,27 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 
 const AuthContext = createContext(null);
 
+// Read a JSON response safely. On a misconfigured deployment the API can
+// return an HTML page (e.g. Vercel's "The page could not be found"), which
+// would otherwise surface as a confusing "Unexpected token '<'" error.
+async function parseJsonResponse(res) {
+  const text = await res.text();
+  const contentType = (res.headers.get('content-type') || '').toLowerCase();
+
+  if (!contentType.includes('application/json')) {
+    throw new Error(
+      'Cannot reach the BasaMatch API. The server returned an HTML page instead of JSON. ' +
+      'Make sure the backend API is running/deployed, then try again.'
+    );
+  }
+
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error('The server returned an invalid response. Please try again.');
+  }
+}
+
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(() => {
     try {
@@ -39,7 +60,7 @@ export function AuthProvider({ children }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password })
       });
-      const data = await res.json();
+      const data = await parseJsonResponse(res);
       if (!res.ok) {
         throw new Error(data.error || 'Failed to sign in');
       }
@@ -60,7 +81,7 @@ export function AuthProvider({ children }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, email, password, role })
       });
-      const data = await res.json();
+      const data = await parseJsonResponse(res);
       if (!res.ok) {
         throw new Error(data.error || 'Failed to create account');
       }
@@ -90,7 +111,7 @@ export function AuthProvider({ children }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(profileData)
       });
-      const data = await res.json();
+      const data = await parseJsonResponse(res);
       if (!res.ok) throw new Error(data.error || 'Update failed');
       setUser(data.user);
       return { success: true, user: data.user };
@@ -105,7 +126,7 @@ export function AuthProvider({ children }) {
       const res = await authFetch(`/api/user/saved-properties/${propertyId}`, {
         method: 'POST'
       });
-      const data = await res.json();
+      const data = await parseJsonResponse(res);
       if (res.ok) {
         setUser(prev => ({
           ...prev,

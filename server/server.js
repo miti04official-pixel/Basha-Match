@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import fs from 'fs/promises';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';
 import { v2 as cloudinary } from 'cloudinary';
@@ -38,6 +38,39 @@ const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json({ limit: '15mb' }));
+
+// Ensure MongoDB is connected (cached across warm serverless invocations).
+// On a normal server this resolves once on the first request; on Vercel it
+// connects per warm function instance so the API never runs blind.
+let dbReadyPromise = null;
+function ensureDatabase() {
+  if (!dbReadyPromise) {
+    dbReadyPromise = connectDB()
+      .then(async (connected) => {
+        if (connected) {
+          try {
+            const userCount = await User.countDocuments();
+            if (userCount === 0) {
+              await seedDatabase(false);
+            }
+          } catch (err) {
+            console.warn('Auto-seed check note:', err.message);
+          }
+        }
+        return connected;
+      })
+      .catch((err) => {
+        console.warn('Database bootstrap note:', err.message);
+        return false;
+      });
+  }
+  return dbReadyPromise;
+}
+
+app.use(async (req, res, next) => {
+  await ensureDatabase();
+  next();
+});
 
 const USERS_FILE = path.join(__dirname, 'data', 'users.json');
 const PROPERTIES_FILE = path.join(__dirname, 'data', 'properties.json');
@@ -816,7 +849,13 @@ app.delete('/api/properties/:id', requireAuth, async (req, res) => {
   }
 });
 
-// Serve frontend build if dist folder exists
+// Unknown API routes always answer with JSON (never Express's HTML 404 page).
+app.use('/api', (req, res) => {
+  res.status(404).json({ error: `API route not found: ${req.method} ${req.originalUrl}` });
+});
+
+// Serve frontend build if dist folder exists (local production server).
+// On Vercel the static frontend is served by the CDN and only /api/* reaches here.
 const distPath = path.join(__dirname, '..', 'dist');
 app.use(express.static(distPath));
 app.get('*', (req, res, next) => {
@@ -830,22 +869,27 @@ app.get('*', (req, res, next) => {
   });
 });
 
-// Start Server & Connect MongoDB
-app.listen(PORT, async () => {
-  console.log(`🚀 BasaMatch API server running at http://localhost:${PORT}`);
-  
-  // Connect MongoDB
-  const mongoConnected = await connectDB();
-  if (mongoConnected) {
-    try {
-      const userCount = await User.countDocuments();
-      if (userCount === 0) {
-        console.log('📦 First-time MongoDB run detected. Auto-seeding initial data...');
-        await seedDatabase(false);
-        console.log('✅ MongoDB auto-seeded with verified properties and accounts.');
-      }
-    } catch (err) {
-      console.warn('Auto-seed check note:', err.message);
-    }
+// Always answer API errors with JSON so the frontend never tries to parse HTML.
+app.use((err, req, res, next) => {
+  console.error('Unhandled API error:', err);
+  if (res.headersSent) {
+    return next(err);
   }
+  res.status(500).json({ error: 'Internal server error.' });
 });
+
+const isDirectRun =
+  process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+
+// Start the long-running server only when this file is executed directly
+// (`npm start` / `node server/server.js`). When Vercel imports the app as a
+// serverless function, `app.listen` must NOT run.
+if (isDirectRun) {
+  app.listen(PORT, async () => {
+    console.log(`🚀 BasaMatch API server running at http://localhost:${PORT}`);
+    await ensureDatabase();
+  });
+}
+
+export default app;
+
