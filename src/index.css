@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', Arial, -apple-system, sans-serif;
+    color: #073F49;
+    background-color: #F8FFFF;
+  }
+}
+
+/* Custom gradient background matching the SVG designs */
+.bg-basamatch-gradient {
+  background: linear-gradient(135deg, #C8F7F5 0%, #63D5DD 100%);
+}
+
+.bg-basamatch-hero {
+  background: linear-gradient(135deg, #C8F7F5 0%, #76E0E6 50%, #63D5DD 100%);
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

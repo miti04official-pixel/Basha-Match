@@ -1,0 +1,44 @@
+[
+  {
+    "id": "inq_1",
+    "propertyId": "1",
+    "propertyTitle": "Modern 2 Bedroom Apartment",
+    "senderName": "Sadia Rahman",
+    "senderEmail": "sadia@example.com",
+    "senderPhone": "+880 1711-223344",
+    "message": "Interested in Modern 2 Bedroom. Is this apartment still available for move-in next month?",
+    "type": "inquiry",
+    "status": "new",
+    "createdAt": "2026-11-09T14:20:00.000Z",
+    "reply": null
+  },
+  {
+    "id": "inq_2",
+    "propertyId": "1",
+    "propertyTitle": "Modern 2 Bedroom Apartment",
+    "senderName": "Tanvir Hasan",
+    "senderEmail": "tanvir@example.com",
+    "senderPhone": "+880 1812-998877",
+    "message": "Viewing request • Tomorrow. I would love to see the balcony and kitchen in person.",
+    "type": "viewing",
+    "viewingDate": "Tomorrow",
+    "viewingTime": "4:00 PM",
+    "status": "viewing_scheduled",
+    "createdAt": "2026-11-09T16:45:00.000Z",
+    "reply": "Viewing confirmed for tomorrow at 4:00 PM. See you then!"
+  },
+  {
+    "id": "inq_3",
+    "propertyId": "1",
+    "propertyTitle": "Modern 2 Bedroom Apartment",
+    "senderName": "Nusrat Jahan",
+    "senderEmail": "nusrat@example.com",
+    "senderPhone": "+880 1913-445566",
+    "message": "Question about parking: Does the covered parking area accommodate an SUV easily?",
+    "type": "inquiry",
+    "status": "new",
+    "createdAt": "2026-11-10T08:15:00.000Z",
+    "reply": null
+  }
+]
+

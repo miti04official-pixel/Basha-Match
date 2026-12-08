@@ -1,0 +1,262 @@
+[
+  {
+    "id": "1794297458245",
+    "title": "Bright 2 bedroom apartment",
+    "location": "Sonadanga, Khulna",
+    "fullLocation": "Sonadanga, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 12000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size": "1,100 sq ft",
+    "availableFrom": "01 Oct 2026",
+    "verified": true,
+    "featured": false,
+    "description": "Spacious Apartment in Sonadanga, Khulna. Features high quality finishes and excellent natural light.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Wifi",
+      "Kitchen",
+      "Security"
+    ],
+    "details": {
+      "parking": "Covered parking",
+      "wifi": "High-speed internet",
+      "kitchen": "Modern kitchen",
+      "security": "24/7 security"
+    },
+    "owner": {
+      "name": "tarek rahman",
+      "phone": "+880 1700-000000",
+      "email": "tarek@mail.com"
+    }
+  },
+  {
+    "id": "1794294051539",
+    "title": "Bright 2 bedroom apartment",
+    "location": "Sonadanga, Khulna",
+    "fullLocation": "Sonadanga, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 12000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size": "1,100 sq ft",
+    "availableFrom": "01 Oct 2026",
+    "verified": true,
+    "featured": false,
+    "description": "Spacious Apartment in Sonadanga, Khulna. Features high quality finishes and excellent natural light.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Wifi",
+      "Kitchen",
+      "Security"
+    ],
+    "details": {
+      "parking": "Covered parking",
+      "wifi": "High-speed internet",
+      "kitchen": "Modern kitchen",
+      "security": "24/7 security"
+    },
+    "owner": {
+      "name": "ukyryrfuygi",
+      "phone": "+880 1700-000000",
+      "email": "ftyiruygi@gmail.com"
+    }
+  },
+  {
+    "id": "1",
+    "title": "Modern 2 Bedroom Apartment",
+    "location": "Khulna City",
+    "fullLocation": "Khan Jahan Ali Road, Khulna City, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 6000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size": "1,100 sq ft",
+    "availableFrom": "01 Nov 2026",
+    "verified": true,
+    "featured": true,
+    "description": "Bright, clean apartment in a convenient area with nearby shops, transport, and schools. Features a wide balcony, modern kitchen cabinets, and continuous gas & water supply. Safe residential community suitable for small families or working tenants.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Wifi",
+      "Kitchen",
+      "Security"
+    ],
+    "details": {
+      "parking": "Covered parking",
+      "wifi": "High-speed internet",
+      "kitchen": "Modern kitchen",
+      "security": "24/7 security"
+    },
+    "owner": {
+      "name": "Tanvir Hasan",
+      "phone": "+880 1712-345678",
+      "email": "tanvir.owner@basamatch.com"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Bright Family Home",
+    "location": "Sonadanga",
+    "fullLocation": "Sonadanga R/A, 2nd Phase, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 12000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size": "1,450 sq ft",
+    "availableFrom": "Immediate",
+    "verified": true,
+    "featured": true,
+    "description": "Spacious 3 bedroom family residence with plenty of natural light. Close to Sonadanga Bus Terminal, reputed schools, and medical facilities. Peaceful neighborhood with broad access roads and dedicated power generator backup.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Furnished",
+      "Security",
+      "Kitchen"
+    ],
+    "details": {
+      "parking": "Designated garage",
+      "wifi": "Fiber optical line ready",
+      "kitchen": "Semi-modular kitchen",
+      "security": "CCTV & Night Guard"
+    },
+    "owner": {
+      "name": "Mustafizur Rahman",
+      "phone": "+880 1819-876543",
+      "email": "mustafiz@basamatch.com"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Cozy City Apartment",
+    "location": "Khalishpur",
+    "fullLocation": "Near Khalishpur Housing Estate, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 18000,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "size": "950 sq ft",
+    "availableFrom": "15 Nov 2026",
+    "verified": true,
+    "featured": true,
+    "description": "Well-ventilated apartment in a secure gated community. Perfect for small families or working professionals. Open floor plan with high ceilings, large windows, and freshly painted interiors.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Wifi",
+      "Security"
+    ],
+    "details": {
+      "parking": "Bike & Car space",
+      "wifi": "High-speed line installed",
+      "kitchen": "Standard kitchen",
+      "security": "Guard on duty 24/7"
+    },
+    "owner": {
+      "name": "Farhana Akter",
+      "phone": "+880 1911-223344",
+      "email": "farhana@basamatch.com"
+    }
+  },
+  {
+    "id": "4",
+    "title": "Green View Flat",
+    "location": "Boyra",
+    "fullLocation": "Boyra Main Road, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 9500,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size": "1,200 sq ft",
+    "availableFrom": "01 Dec 2026",
+    "verified": true,
+    "featured": false,
+    "description": "Overlooking a lush green park in Boyra. Modern tile finishes, separate dining space, and dual balconies offering refreshing evening breeze and peaceful atmosphere.",
+    "amenities": [
+      "Balcony",
+      "Parking",
+      "Kitchen"
+    ],
+    "details": {
+      "parking": "Front porch parking",
+      "wifi": "Broadband ready",
+      "kitchen": "Tile finish kitchen",
+      "security": "Gated perimeter"
+    },
+    "owner": {
+      "name": "Anisur Zaman",
+      "phone": "+880 1711-556677",
+      "email": "anisur@basamatch.com"
+    }
+  },
+  {
+    "id": "5",
+    "title": "Lake Side Residence",
+    "location": "Nirala",
+    "fullLocation": "Nirala R/A, Lake Drive, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 15000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size": "1,600 sq ft",
+    "availableFrom": "Immediate",
+    "verified": true,
+    "featured": false,
+    "description": "Premium lakeside flat with picturesque sunset views. Fully tiled, generator backup for lifts and stairs, rooftop garden access, and children play area in the compound.",
+    "amenities": [
+      "Parking",
+      "Balcony",
+      "Wifi",
+      "Kitchen",
+      "Security",
+      "Furnished"
+    ],
+    "details": {
+      "parking": "Basement parking slot",
+      "wifi": "High-speed WiFi included",
+      "kitchen": "European style modular kitchen",
+      "security": "24/7 Professional security"
+    },
+    "owner": {
+      "name": "Rafiqul Islam",
+      "phone": "+880 1612-998877",
+      "email": "rafiqul@basamatch.com"
+    }
+  },
+  {
+    "id": "6",
+    "title": "City Center Studio",
+    "location": "Moylapota",
+    "fullLocation": "Moylapota Square, Khulna, Bangladesh",
+    "propertyType": "Apartment",
+    "rent": 7500,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "size": "650 sq ft",
+    "availableFrom": "01 Nov 2026",
+    "verified": true,
+    "featured": false,
+    "description": "Affordable studio apartment in the heart of Moylapota. Walking distance to supermarkets, restaurants, banks, and major medical centers. Low maintenance cost.",
+    "amenities": [
+      "Wifi",
+      "Kitchen",
+      "Security"
+    ],
+    "details": {
+      "parking": "Motorcycle parking inside gate",
+      "wifi": "Shared high-speed WiFi",
+      "kitchen": "Compact kitchenette",
+      "security": "CCTV monitoring"
+    },
+    "owner": {
+      "name": "Nazmul Haque",
+      "phone": "+880 1515-443322",
+      "email": "nazmul@basamatch.com"
+    }
+  }
+]

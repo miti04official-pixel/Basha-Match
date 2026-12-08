@@ -1,0 +1,119 @@
+[
+  {
+    "id": "usr_demo123",
+    "name": "Sadia Rahman",
+    "email": "demo@basamatch.com",
+    "password": "$2a$10$rCvh7P5tD7O7zL7sQ3K20u1Fq8hJzHq0qKqR0C3lD4p3wK3G5C5O2",
+    "plainPasswordForTesting": "password123",
+    "role": "renter",
+    "phone": "+880 1711-223344",
+    "city": "Khulna, Bangladesh",
+    "bio": "Looking for a clean 2 bedroom home close to city center.",
+    "verified": true,
+    "preferences": {
+      "location": "Khulna City",
+      "budget": "৳6,000 – ৳15,000 / month",
+      "property": "Apartment • 2+ bedrooms",
+      "amenities": "Parking • Balcony • Wifi"
+    },
+    "savedProperties": [
+      "3",
+      "4"
+    ],
+    "createdAt": "2026-10-27T10:00:00.000Z"
+  },
+  {
+    "id": "usr_owner456",
+    "name": "Rahim Ahmed",
+    "email": "owner@basamatch.com",
+    "password": "$2a$10$rCvh7P5tD7O7zL7sQ3K20u1Fq8hJzHq0qKqR0C3lD4p3wK3G5C5O2",
+    "plainPasswordForTesting": "password123",
+    "role": "owner",
+    "phone": "+880 1819-876543",
+    "city": "Khulna, Bangladesh",
+    "bio": "Property owner in Khulna with multiple furnished and unfurnished rental units.",
+    "verified": true,
+    "memberSince": "2024",
+    "activeListingsCount": 8,
+    "inquiriesCount": 24,
+    "responseRate": "92%",
+    "createdAt": "2026-10-27T11:00:00.000Z"
+  },
+  {
+    "id": "usr_1793091996153_prdw4",
+    "name": "Nafis Fuad",
+    "email": "nafis.fuad@example.com",
+    "password": "$2a$10$jjEx7YwHqx.lUI.7fiYB4.k2tWe7pBUxQHmrXPfetdlNfqeS8ok/K",
+    "role": "renter",
+    "preferences": {
+      "location": "Sonadanga",
+      "budget": "৳8,000 – ৳16,000 / month",
+      "property": "Apartment • 3 bedrooms",
+      "amenities": "Parking • Wifi"
+    },
+    "savedProperties": [
+      "2"
+    ],
+    "createdAt": "2026-10-27T09:06:36.153Z"
+  },
+  {
+    "id": "usr_1793092505929_xxa9g",
+    "name": "miti",
+    "email": "miti04official@gmail.com",
+    "password": "$2a$10$Up/tCch61yGWJ50I/qlJNeIvWf6nNO/4Kb.di2VhoUkap5aKePUzi",
+    "role": "renter",
+    "preferences": {
+      "location": "Khulna City",
+      "budget": "৳6,000 – ৳15,000 / month",
+      "property": "Apartment • 2+ bedrooms",
+      "amenities": "Parking • Balcony • Wifi"
+    },
+    "savedProperties": [
+      "1",
+      "3"
+    ],
+    "createdAt": "2026-10-27T09:15:05.929Z"
+  },
+  {
+    "id": "usr_1794294001861_jeyhq",
+    "name": "ukyryrfuygi",
+    "email": "ftyiruygi@gmail.com",
+    "password": "$2a$10$Pfe9QrWO9px04j5vzmDnbOdmcY4yIvkC5Da./WwLweaWP4xgqEsQK",
+    "role": "renter",
+    "city": "Khulna, Bangladesh",
+    "phone": "+880 1700-000000",
+    "bio": "Looking for an ideal home.",
+    "verified": true,
+    "preferences": {
+      "location": "Khulna City",
+      "budget": "৳6,000 – ৳15,000 / month",
+      "property": "Apartment • 2+ bedrooms",
+      "amenities": "Parking • Balcony • Wifi"
+    },
+    "savedProperties": [
+      "1",
+      "3"
+    ],
+    "activeListingsCount": 0,
+    "inquiriesCount": 0,
+    "responseRate": "92%",
+    "createdAt": "2026-11-10T07:00:01.861Z"
+  },
+  {
+    "id": "usr_1794294417641_c19it",
+    "name": "tarek rahman",
+    "email": "tarek@mail.com",
+    "password": "$2a$10$mvQrsVbn6c.K6Szl1vmlIOK9gnK0XZqUEBCp2Bgj584ybWdQbOSSi",
+    "role": "owner",
+    "city": "Khulna, Bangladesh",
+    "phone": "+880 1700-000000",
+    "bio": "Property owner in Khulna.",
+    "verified": true,
+    "preferences": null,
+    "savedProperties": [],
+    "activeListingsCount": 1,
+    "inquiriesCount": 3,
+    "responseRate": "92%",
+    "createdAt": "2026-11-10T07:06:57.641Z"
+  }
+]
