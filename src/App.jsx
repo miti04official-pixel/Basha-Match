@@ -39,6 +39,14 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Strict auth gate: until the user signs in or signs up, only the auth
+  // pages are reachable. No navbar, no listings, no property data.
+  if (!user) {
+    return currentPage === 'sign-up'
+      ? <SignUpPage onNavigate={navigate} />
+      : <SignInPage onNavigate={navigate} />;
+  }
+
   return (
     <div className="min-h-screen flex flex-col font-sans text-[#073F49] selection:bg-[#0B8996] selection:text-white bg-[#F8FFFF]">
       {/* Top Navigation Bar */}
